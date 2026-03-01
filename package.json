@@ -1,0 +1,41 @@
+{
+  "name": "clara-ai",
+  "version": "0.1.0",
+  "description": "Deploy tokens on Base chain from your terminal. Powered by Bankr.",
+  "keywords": ["crypto", "token", "base", "deploy", "cli", "bankr", "clara", "web3", "erc20"],
+  "author": "Clara AI <hello@aiclara.xyz>",
+  "license": "MIT",
+  "homepage": "https://aiclara.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/joymadhu49/clara-ai"
+  },
+  "type": "module",
+  "bin": {
+    "clara": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "commander": "^14.0.3",
+    "inquirer": "^13.3.0",
+    "ora": "^9.3.0"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^9.0.9",
+    "@types/node": "^20",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
